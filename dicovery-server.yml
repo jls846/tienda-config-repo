@@ -1,6 +1,9 @@
+server:
+  port: 8761
+
 eureka:
   instance:
     hostname: localhost
   client:
-    register-with-eureka: false
-    fetch-registry: false
+    register-with-eureka: false # No se registra a sí mismo
+    fetch-registry: false      # No necesita buscarse a sí mismo
